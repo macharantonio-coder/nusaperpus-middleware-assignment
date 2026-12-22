@@ -1,0 +1,11 @@
+import { Router } from 'express';
+import userRoutes from './user.routes.js';
+import categoryRoutes from './category.routes.js';
+import bookRoutes from './book.routes.js';
+import authRoutes from './auth.routes.js';
+const router = Router();
+router.use('/auth', authRoutes);
+router.use('/users', userRoutes);
+router.use('/categories', categoryRoutes);
+router.use('/books', bookRoutes);
+export default router;
